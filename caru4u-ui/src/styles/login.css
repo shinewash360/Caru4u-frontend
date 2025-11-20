@@ -1,0 +1,106 @@
+/* Page background */
+.login-container {
+  min-height: 100vh;
+  background: #e6f3ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main box */
+.login-box {
+  background: #ffffff;
+  width: 850px;
+  border-radius: 25px;
+  display: flex;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* Left image section */
+.login-image-section {
+  background: #e6f3ff;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-image {
+  width: 90%;
+  height: auto;
+}
+
+/* Right form */
+.login-form-section {
+  width: 50%;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #0f1b3d;
+  margin-bottom: 40px;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d0dceb;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Password input with eye icon */
+.password-wrapper {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Login button */
+.login-button {
+  width: 100%;
+  padding: 14px;
+  background: #0f1b3d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-button:hover {
+  background: #162a56;
+}
+
+/* Links */
+.forgot-password,
+.signup {
+  text-align: center;
+  color: #555;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.signup-link {
+  color: blue;
+  cursor: pointer;
+}
